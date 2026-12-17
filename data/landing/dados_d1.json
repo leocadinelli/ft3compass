@@ -1,0 +1,1 @@
+{"success": false, "error": {"issues": [{"received": "1m", "code": "invalid_enum_value", "options": ["1d", "2d", "5d", "7d", "1mo", "3mo", "6mo", "1y", "2y", "5y", "10y", "ytd", "max"], "path": ["range"], "message": "Invalid enum value. Expected '1d' | '2d' | '5d' | '7d' | '1mo' | '3mo' | '6mo' | '1y' | '2y' | '5y' | '10y' | 'ytd' | 'max', received '1m'"}], "name": "ZodError"}}
